@@ -1,0 +1,11 @@
+data/
+.env
+.venv/
+__pycache__/
+*.pyc
+exports/
+*.dump
+/pgdata/
+/backups/
+*.backup
+бразил вб.zip
